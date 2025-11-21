@@ -74,7 +74,7 @@ export default function Home() {
               <h1 className="text-4xl font-bold font-headline">Together 💖</h1>
             </div>
             <CardDescription className="text-lg">
-              Built for Manoshi
+             BFM
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -88,7 +88,7 @@ export default function Home() {
           </CardContent>
         </Card>
         <footer className="absolute bottom-4 text-center text-xs text-muted-foreground z-10">
-          <p>Built for Manoshi</p>
+          <p>BFM</p>
         </footer>
       </main>
     </>
