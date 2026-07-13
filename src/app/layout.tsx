@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: 'Together 💖',
-  description: 'Built for Manoshi',
+  description: 'BFM',
 };
 
 export default function RootLayout({
